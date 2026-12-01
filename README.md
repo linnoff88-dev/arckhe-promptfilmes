@@ -1,27 +1,23 @@
-ï»¿# ê°Å¸Å½Â¬ Prompt Director ê¢â¬â Imagens e CARCKHÉ com IA
+[![arckhe-promptfilmes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promptfilmes/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🎬 Prompt Director — Imagens e Carckhe com IA
 
+Curso completo de prompts visuais para geradores de imagem e vídeo: Midjourney v7, Sora 2, Veo 3, Runway Gen-4, Flux 1.1 Pro, Flux Kontext, Nano Banana, Seedance 2, Kling 2.5, Ideogram 3 e mais.
 
-Curso completo de prompts visuais para geradores de imagem e vêÂ­deo: Midjourney v7, Sora 2, Veo 3, Runway Gen-4, Flux 1.1 Pro, Flux Kontext, Nano Banana, Seedance 2, Kling 2.5, Ideogram 3 e mais.
-
-**Site:** https://linnoff88-dev.github.io/arckhe-/
+**Site:** https://linnoff88-dev.github.io/arckhe-promptfilmes/
 
 ## Estrutura
 
-- **ê°Å¸Å¸Â¢ Trilha 1 ê¢â¬â Fundamentos** (5 mêÂ³dulos) êÂ· A gramêÂ¡tica do prompt visual
-- **ê°Å¸âÂµ Trilha 2 ê¢â¬â TêÂ©cnicas** (5 mêÂ³dulos) êÂ· Sintaxe e controle de cada ferramenta
-- **ê°Å¸Å¸Â£ Trilha 3 ê¢â¬â AvanêÂ§ado** (5 mêÂ³dulos) êÂ· DireêÂ§êÂ£o de arte, storytelling, pipeline hêÂ­brido
-- **ê°Å¸Å¸Â¡ Trilha 4 ê¢â¬â Receitas Prontas** (4 mêÂ³dulos êâ 6 receitas) êÂ· Biblioteca copy-paste
+- **🟢 Trilha 1 — Fundamentos** (5 módulos) · A gramática do prompt visual
+- **🔵 Trilha 2 — Técnicas** (5 módulos) · Sintaxe e controle de cada ferramenta
+- **🟣 Trilha 3 — Avançado** (5 módulos) · Direção de arte, storytelling, pipeline híbrido
+- **🟡 Trilha 4 — Receitas Prontas** (4 módulos × 6 receitas) · Biblioteca copy-paste
 
-**Total:** 1 landing + 4 êÂ­ndices + 19 mêÂ³dulos = 24 pêÂ¡ginas
+**Total:** 1 landing + 4 índices + 19 módulos = 24 páginas
 
 ## Como rodar localmente
 
-NêÂ£o tem build. Abrir qualquer `.html` direto no navegador.
+Não tem build. Abrir qualquer `.html` direto no navegador.
 
 ```bash
 python3 -m http.server 8000
@@ -30,11 +26,4 @@ python3 -m http.server 8000
 
 ## Um curso
 
-[ARCKHÉ AI](https://ARCKHÉ AI) êÂ· 2026 êÂ· Estado da arte maio/2026
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-promptfilmes) · 2026 · Estado da arte maio/2026
