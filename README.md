@@ -1,6 +1,6 @@
 [![arckhe-promptfilmes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promptfilmes/)
 
-# 🎬 Prompt Director — Imagens e Carckhe com IA
+# 🎬 Prompt Director — Imagens e Cinema com IA
 
 Curso completo de prompts visuais para geradores de imagem e vídeo: Midjourney v7, Sora 2, Veo 3, Runway Gen-4, Flux 1.1 Pro, Flux Kontext, Nano Banana, Seedance 2, Kling 2.5, Ideogram 3 e mais.
 
