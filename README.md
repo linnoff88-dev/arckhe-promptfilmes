@@ -26,4 +26,4 @@ python3 -m http.server 8000
 
 ## Um curso
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-promptfilmes) · 2026 · Estado da arte maio/2026
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-promptfilmes/) · 2026 · Estado da arte maio/2026
